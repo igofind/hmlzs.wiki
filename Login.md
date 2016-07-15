@@ -8,6 +8,6 @@
 	
 ![登录界面](http://igofind.github.io/lib/images/hmlzs/login.jpg)
 
-## **后台主页面**：
+## **后台主界面**：
 
 ![登录成功](http://igofind.github.io/lib/images/hmlzs/login_success.jpg)
