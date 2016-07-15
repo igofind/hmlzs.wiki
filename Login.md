@@ -1,6 +1,6 @@
 # **登录**
 
-> **后台地址**： [http://cms.hmlzs.cn/cn/admin/login](http://cms.hmlzs.cn/cn/admin/login)
+> **登录地址**： [http://cms.hmlzs.cn/cn/admin/login](http://cms.hmlzs.cn/cn/admin/login)
 
 ## **登录界面**： 
 
