@@ -1,1 +1,1 @@
-> 老祖寺后台使用说明
+> 老祖寺后台使用说明 ( 登录地址：[http://cms.hmlzs.cn/cn/admin/login](http://cms.hmlzs.cn/cn/admin/login) )
