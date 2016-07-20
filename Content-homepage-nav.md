@@ -19,6 +19,7 @@
 
 ![导航更新后](http://igofind.github.io/lib/images/hmlzs/Content_homepage_nav1_before.jpg)![导航更新前](http://igofind.github.io/lib/images/hmlzs/Content_homepage_nav1_after.jpg)
 
+
 ### Banner更新
 
 ![Banner更新对话框](http://igofind.github.io/lib/images/hmlzs/Content_homepage_banner.jpg)
@@ -30,6 +31,7 @@
 + 点击`保存`按钮，保存修改。
 + 点击`应用`按钮，Banner修改即可生效。
 
+ 
 ### 广种福田更新
 
 ![Banner更新对话框](http://igofind.github.io/lib/images/hmlzs/Content_homepage_futian.jpg)
@@ -40,3 +42,8 @@
 + 根据需要修改`广种福田`更新对话框中的内容。
 + 点击`保存`按钮，保存修改。
 + 点击`应用`按钮，广种福田内容修改即可生效。
+
+创建导航栏中`广种福田`对应的文章
++ 按照普通文章的创建步骤，新建一篇栏目为`广种福田`的文章 ( 记下发布后的文章地址，步骤2中要用 ) 。
++ 打开`首页管理`窗口，将`Banner更新`对话框中`导航(次)`下`广种福田`中的链接改为刚才新建文章的地址。
++ 点击`保存` > `应用`。
