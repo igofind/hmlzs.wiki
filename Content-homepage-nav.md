@@ -20,8 +20,7 @@
 ![导航更新前](http://igofind.github.io/lib/images/hmlzs/Content_homepage_nav_before.jpg)
 ![导航更新前](http://igofind.github.io/lib/images/hmlzs/Content_homepage_nav_after.jpg)
 
-![导航更新后](http://igofind.github.io/lib/images/hmlzs/Content_homepage_nav1_before.jpg)
-![导航更新前](http://igofind.github.io/lib/images/hmlzs/Content_homepage_nav1_after.jpg)
+![导航更新后](http://igofind.github.io/lib/images/hmlzs/Content_homepage_nav1_before.jpg)![导航更新前](http://igofind.github.io/lib/images/hmlzs/Content_homepage_nav1_after.jpg)
 
 
 ### Banner更新
